@@ -17,16 +17,17 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 Each micro report must include a  ( from [US-Core DiagnosticReport])
 
-1. * a status
-1. * a category code of ‘LAB’
-1.  *  ?micro category code as translation?
-1. * a code (preferably a LOINC code) which tells you what is being measured
-1.     * (create a micro valeuset with extensible binding)
-1. * a patient
-1. * a time indicating when the measurement was taken
-1. * a time indicating when the measurement was reported
-1. * who issues the report
-1. * at least one result (an Observation reference)
+1.  a status
+1.  a category code of ‘LAB’
+1.    ?micro category code as translation?
+1.  a code (preferably a LOINC code) which tells you what is being measured
+1.      (create a micro valeuset with extensible binding)
+1.  a patient
+1.  a time indicating when the measurement was taken
+1.  a time indicating when the measurement was reported
+1.  who issues the report
+1.  at least one result (an Observation reference)
+
 
 Each micro report [must support]:
 
@@ -36,13 +37,13 @@ stuff from LRI and USLab
 
 Each micro Observation panel must include a ( from [US-Core Observation])
 
-1. * a status
-1. * a category code of ‘laboratory’
-1.    *   ?micro category code as translation?
-1. * a LOINC code, if available, which tells you what is being measured
-1.    * (create a micro valueset with extensible binding)
-1. * a patient
-1. * related observations
+1.  a status
+1.  a category code of ‘laboratory’
+1.       ?micro category code as translation?
+1.  a LOINC code, if available, which tells you what is being measured
+1.     (create a micro valueset with extensible binding)
+1.  a patient
+1.  related observations
 
 Each micro atomic observation [must support]:
 
