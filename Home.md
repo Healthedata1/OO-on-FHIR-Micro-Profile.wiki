@@ -13,7 +13,7 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 ##Simple summary of mandatory and must support elements
 
-###[DiagnosticReport]
+###[DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results (we may want to define a bundle profile or require _includes of server here)
 
 Each micro report must include a  ( from [US-Core DiagnosticReport])
 
@@ -32,9 +32,9 @@ Each micro report [must support]:
 
 stuff from LRI and USLab
 
-###[Observation]
+###[Observation] is used to both nest the susceptibility results for micro and report the atomic results hence 2 profiles.
 
-each micro Observation panel must include a ( from [US-Core Observation])
+Each micro Observation panel must include a ( from [US-Core Observation])
 
 1. * a status
 1. * a category code of ‘laboratory’
