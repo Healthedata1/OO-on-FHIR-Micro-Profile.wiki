@@ -15,26 +15,44 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 ###[DiagnosticReport]
 
-each micro report must include a  ( from [US-Core DiagnosticReport])
+Each micro report must include a  ( from [US-Core DiagnosticReport])
 
-* a status
-* a category code of ‘LAB’
-* a code (preferably a LOINC code) which tells you what is being measured
-* a patient
-* a time indicating when the measurement was taken
-* a time indicating when the measurement was reported
-* who issues the report
-* at least one result (an Observation reference)
+1. * a status
+1. * a category code of ‘LAB’
+1.  *  ?micro category code as translation?
+1. * a code (preferably a LOINC code) which tells you what is being measured
+1.     * (create a micro valeuset with extensible binding)
+1. * a patient
+1. * a time indicating when the measurement was taken
+1. * a time indicating when the measurement was reported
+1. * who issues the report
+1. * at least one result (an Observation reference)
 
-each micro report [must support]:
+Each micro report [must support]:
+
+stuff from LRI and USLab
 
 ###[Observation]
 
+each micro Observation panel must include a ( from [US-Core Observation])
 
+1. * a status
+1. * a category code of ‘laboratory’
+1.    *   ?micro category code as translation?
+1. * a LOINC code, if available, which tells you what is being measured
+1.    * (create a micro valueset with extensible binding)
+1. * a patient
+1. * related observations
 
-##Simple summary of search requirements
+Each micro atomic observation [must support]:
 
+1. a status
+1. a category code of ‘laboratory’
+1. a LOINC code, if available, which tells you what is being measured
+1. a patient
+1. a result value and, if the result value is a numeric quantity, a standard UCUM unit
 
+stuff from LRI and USLab
 
 [USLab]: http://hl7.org/fhir/uslab/uslab.html
 [Observation]: http://hl7-fhir.github.io/observation.html
