@@ -19,9 +19,9 @@ Each micro report must include a  ( from [US-Core DiagnosticReport])
 
 1.  a status
 1.  a category code of ‘LAB’
-1.    ?micro category code as translation?
+   -    ?micro category code as translation?
 1.  a code (preferably a LOINC code) which tells you what is being measured
-1.      (create a micro valeuset with extensible binding)
+   -    (create a micro valeuset with extensible binding)
 1.  a patient
 1.  a time indicating when the measurement was taken
 1.  a time indicating when the measurement was reported
@@ -39,9 +39,9 @@ Each micro Observation panel must include a ( from [US-Core Observation])
 
 1.  a status
 1.  a category code of ‘laboratory’
-1.       ?micro category code as translation?
+   -   ?micro category code as translation?
 1.  a LOINC code, if available, which tells you what is being measured
-1.     (create a micro valueset with extensible binding)
+    -  (create a micro valueset with extensible binding)
 1.  a patient
 1.  related observations
 
@@ -49,7 +49,9 @@ Each micro atomic observation [must support]:
 
 1. a status
 1. a category code of ‘laboratory’
+   -   ?micro category code as translation?
 1. a LOINC code, if available, which tells you what is being measured
+    -  (create a micro valueset with extensible binding)
 1. a patient
 1. a result value and, if the result value is a numeric quantity, a standard UCUM unit
 
