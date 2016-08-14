@@ -21,21 +21,33 @@ Diagnostic Report --> Observation **panel** for each organism isolated with memb
 - --> Nested Observation panel for the susceptibility results with members
     - coded or numeric Observations for each ABS susceptibility
 
+Profile list:
 
-Each micro report must include a  ( from [US-Core DiagnosticReport] and [USLAB DiagnosticReport])
+Profile|Derived from|Core Resource
+---|---|---
+Micro Report|[US-Core DiagnosticReport],[USLAB DiagnosticReport]|DiagnosticReport
+Micro Observation Panel|[US-Core Observation],[USLAB Observation Panel]|Observation
+Micro Coded Observations|[US-Core Observation],[USLAB Coded Observation]|Observation
+Micro Numeric Observations|[US-Core Observation],[USLAB Numeric Observation]|Observation
+Micro ABX Susceptibility Observation Panel|[US-Core Observation],[USLAB Observation Panel]|Observation
+
+
+
+Each Micro Report must include a  ( from [US-Core DiagnosticReport] and [USLAB DiagnosticReport])
 
 1.  a status
 1.  a identifier (Filler)
 1.  a category code of ‘LAB’
-   -    ?micro category code as translation?
+   -  (micro category code as translation?)
 1.  a code (preferably a LOINC code) which tells you what is being measured
-   -    (create a micro valeuset with extensible binding)
+   -    (create a micro valueset with extensible binding)
 1.  a patient
 1.  a time indicating when the specimen was collected
 1.  a time indicating when the measurement was reported
 1.  who issued the report
 1.  at least one result
- (a reference) (for a final)
+  - (a reference to "Micro Observation Panel Profile")
+  - (for a final)
 1.  The request(order) for the test
 
 
@@ -77,6 +89,9 @@ stuff from LRI and USLab
 [USLab]: http://hl7.org/fhir/uslab/uslab.html
 [Observation]: http://hl7-fhir.github.io/observation.html
 [US-core Observation]: http://hl7.org/FHIR/us/daf/2016Sep/daf-core-diagnosticreport.html
+[USLAB Observation Panel]: http://hl7.org/fhir/uslab/uslab-obspanel.html
+[USLAB Coded Observation]: http://hl7.org/fhir/uslab/uslab-obscode.html
+[USLAB Numeric Observation]: http://hl7.org/fhir/uslab/uslab-obsquantity.html
 [DiagnosticReport]: http://hl7-fhir.github.io/diagnosticreport.html
 [US-Core DiagnosticReport]: http://hl7.org/FHIR/us/daf/2016Sep/daf-core-resultobs.html
 [USLAB DiagnosticReport]: http://hl7.org/fhir/uslab/uslab-dr.html
