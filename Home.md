@@ -15,7 +15,7 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 ###Overview:
 
-[DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results (we may want to define a bundle profile or require _includes of server here).  [Observation] is used to both nest the susceptibility results for micro and report the atomic results hence 2 profiles.
+[DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results (we may want to define a bundle profile or require _includes here).  [Observation] is used to both nest the susceptibility results for micro and report the atomic results hence 2 profiles.
 
 
 Diagnostic Report --> Observation **panel** for each organism isolated with members
