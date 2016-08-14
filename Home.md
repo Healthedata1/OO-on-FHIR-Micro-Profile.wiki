@@ -123,9 +123,9 @@ Each micro atomic observation [must support]:
 1.  a time indicating when the measurement was reported
 1.  the specimen
 1.  a specimen rejection reason
-1.  a reference range
-1.  and interpretation (create micro valueset(s) with extensible binding for coded results)
-1.  a reason if there are no panel members
+1.  a reference range 
+1.  a coded interpretationof the result(create micro valueset(s) with extensible binding for coded results)
+
 
 
 
