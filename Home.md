@@ -127,7 +127,8 @@ Each micro atomic observation [must support]:
 1.  the specimen
 1.  a specimen rejection reason
 1.  a reference range 
-1.  a coded interpretationof the result(create micro valueset(s) with extensible binding for coded results)
+1.  a coded interpretation of the result
+ - (create micro valueset(s) with extensible binding for coded results)
 
 
 
