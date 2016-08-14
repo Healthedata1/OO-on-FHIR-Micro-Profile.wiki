@@ -15,7 +15,12 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 ###[DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results (we may want to define a bundle profile or require _includes of server here)
 
-Diagnostic Report --> Observation panel with members ---> Coded Observations of organism(s) isolated (+- other observations) 
+Diagnostic Report --> Observation **panel** for each organism isolated with members
+- --> Coded Observation the organism isolated
+- --> +- other Observations (e.g. colony counts,  gram positive rods)
+- --> Nested Observation panel for the susceptibility results with members
+    - coded or numeric Observations for each ABS susceptibility
+
 
 Each micro report must include a  ( from [US-Core DiagnosticReport] and [USLAB DiagnosticReport])
 
@@ -29,7 +34,8 @@ Each micro report must include a  ( from [US-Core DiagnosticReport] and [USLAB D
 1.  a time indicating when the specimen was collected
 1.  a time indicating when the measurement was reported
 1.  who issued the report
-1.  at least one result (an Observation reference) (for a final)
+1.  at least one result
+ (a reference) (for a final)
 1.  The request(order) for the test
 
 
