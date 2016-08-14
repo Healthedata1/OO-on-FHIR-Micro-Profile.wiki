@@ -11,33 +11,42 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 
 
-##Simple summary of mandatory and must support elements
+##[Simple summary of mandatory and must support elements]
 
 ###[DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results (we may want to define a bundle profile or require _includes of server here)
 
-Each micro report must include a  ( from [US-Core DiagnosticReport])
+Each micro report must include a  ( from [US-Core DiagnosticReport] and [USLAB DiagnosticReport])
 
 1.  a status
+1.  a identifier (Filler)
 1.  a category code of ‘LAB’
    -    ?micro category code as translation?
 1.  a code (preferably a LOINC code) which tells you what is being measured
    -    (create a micro valeuset with extensible binding)
 1.  a patient
-1.  a time indicating when the measurement was taken
+1.  a time indicating when the specimen was collected
 1.  a time indicating when the measurement was reported
-1.  who issues the report
-1.  at least one result (an Observation reference)
+1.  who issued the report
+1.  at least one result (an Observation reference) (for a final)
+1.  The request(order) for the test
 
 
 Each micro report [must support]:
 
-stuff from LRI and USLab
+(stuff from LRI OBR and ORU and [USLAB DiagnosticReport])
+
+1.  an identifier (Placer)
+1.  the specimen
+1.  A conclusion code
+1.  coded diagnosis
+1.  Formatted text report
 
 ###[Observation] is used to both nest the susceptibility results for micro and report the atomic results hence 2 profiles.
 
 Each micro Observation panel must include a ( from [US-Core Observation])
 
 1.  a status
+1.  an identifier (placer)
 1.  a category code of ‘laboratory’
    -   ?micro category code as translation?
 1.  a LOINC code, if available, which tells you what is being measured
@@ -62,7 +71,9 @@ stuff from LRI and USLab
 [US-core Observation]: http://hl7.org/FHIR/us/daf/2016Sep/daf-core-diagnosticreport.html
 [DiagnosticReport]: http://hl7-fhir.github.io/diagnosticreport.html
 [US-Core DiagnosticReport]: http://hl7.org/FHIR/us/daf/2016Sep/daf-core-resultobs.html
+[USLAB DiagnosticReport]: http://hl7.org/fhir/uslab/uslab-dr.html
 [LRI]: http://www.hl7.org/implement/standards/product_brief.cfm?product_id=279
 [FHIR micro example diagram]: http://healthedatainc.com/go-ftp/culture%20with%20susc%20fhir%20diagram.png
 [FHIR example]:  http://hl7-fhir.github.io/diagnosticreport-micro1.html
 [must support]:http://hl7.org/FHIR/us/daf/2016Sep/daf-core.html#definitions-interpretations-and-requirements-common-to-all-daf-actors
+
