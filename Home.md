@@ -17,7 +17,7 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 [DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results (we may want to define a bundle profile or require _includes here).  [Observation] is used to both nest the susceptibility results for micro and report the atomic results.
 
-*NOTE: Due to absence of conduction in FHIR, there is no way to identify the organism targeted by the susceptibility observation.  That means when inspecting a observation resource in isolation you can not infer what organism is being tested.*
+*NOTE: Due to absence of conduction in FHIR, there is no way to identify the organism targeted by the susceptibility observation.  That means when inspecting a single micro susceptibility observation resource in isolation you can not infer what organism is being tested.*
 
 Diagnostic Report --> Observation **panel** for each organism isolated with members
 - --> Coded Observation the organism isolated
