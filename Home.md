@@ -11,9 +11,12 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 
 
-##[Simple summary of mandatory and must support elements]
+##Simple summary of mandatory and must support elements
 
-###[DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results (we may want to define a bundle profile or require _includes of server here)
+###Overview:
+
+[DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results (we may want to define a bundle profile or require _includes of server here).  [Observation] is used to both nest the susceptibility results for micro and report the atomic results hence 2 profiles.
+
 
 Diagnostic Report --> Observation **panel** for each organism isolated with members
 - --> Coded Observation the organism isolated
@@ -32,8 +35,8 @@ Micro Numeric Observations|[US-Core Observation],[USLAB Numeric Observation]|Obs
 Micro ABX Susceptibility Observation Panel|[US-Core Observation],[USLAB Observation Panel]|Observation
 
 
-
-Each Micro Report must include a  ( from [US-Core DiagnosticReport] and [USLAB DiagnosticReport])
+**Micro Report**
+Each Micro Report must include 
 
 1.  a status
 1.  a identifier (Filler)
@@ -53,7 +56,7 @@ Each Micro Report must include a  ( from [US-Core DiagnosticReport] and [USLAB D
 
 Each micro report [must support]:
 
-(stuff from LRI OBR and ORU and [USLAB DiagnosticReport])
+(stuff from LRI OBR and ORU)
 
 1.  an identifier (Placer)
 1.  the specimen
@@ -61,9 +64,9 @@ Each micro report [must support]:
 1.  coded diagnosis
 1.  Formatted text report
 
-###[Observation] is used to both nest the susceptibility results for micro and report the atomic results hence 2 profiles.
+**Micro Observation Panel**
 
-Each micro Observation panel must include a ( from [US-Core Observation])
+Each Micro Observation Panel must include:
 
 1.  a status
 1.  an identifier (placer)
@@ -75,6 +78,8 @@ Each micro Observation panel must include a ( from [US-Core Observation])
 1.  related observations
 
 Each micro atomic observation [must support]:
+
+(stuff from LRI OBX and OBR)
 
 1. a status
 1. a category code of ‘laboratory’
