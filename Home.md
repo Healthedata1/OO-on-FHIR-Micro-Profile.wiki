@@ -20,7 +20,7 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 *NOTE: Due to absence of conduction in FHIR, there is no way to identify the organism targeted by the susceptibility observation.  That means when inspecting a single micro susceptibility observation resource you can not infer what organism is being tested.*
 
 Diagnostic Report --> Observation **panel** for each organism isolated with members
-- --> Coded Observation the organism isolated
+- --> Coded Observation of the organism isolated
 - --> +- other Observations (e.g. colony counts,  gram positive rods)
 - --> Nested Observation panel for the susceptibility results with members
     - coded or numeric Observations for each ABS susceptibility
