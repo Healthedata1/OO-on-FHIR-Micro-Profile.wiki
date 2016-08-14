@@ -36,6 +36,7 @@ Micro ABX Susceptibility Observation Panel|[US-Core Observation],[USLAB Observat
 
 
 **Micro Report**
+
 Each Micro Report must include 
 
 1.  a status
@@ -74,10 +75,13 @@ Each Micro Observation Panel and Micro ABX Susceptibility Observation Panel must
    -   ?micro category code as translation?
 1.  a category code of ‘result' or 'AOE'
 1.  a LOINC code, if available, which tells you what is being measured
-    -  (create a micro valueset with extensible binding for each type of observation panel)
+    -  (create micro valueset(s) with extensible binding for each type of observation panel)
 1.  a patient
-1.  related observations
+1.  performing organization
+1.  related observations or a reason if there are no panel members
    -  reference to appropriate profiles for each type of observation panel
+
+
 
 Each micro atomic observation [must support]:
 
@@ -90,7 +94,41 @@ Each micro atomic observation [must support]:
 1.  a specimen rejection reason
 1.  a reason if there are no panel members
 
-stuff from LRI and USLab
+
+**'Simple' Observations**
+
+Each Micro Coded Observations and Micro Numeric Observations must include:
+
+1.  a status
+1.  an identifier (Filler)
+1.  a category code of ‘laboratory’
+   -   ?micro category code as translation?
+1.  a category code of ‘result' or 'AOE'
+1.  a LOINC code, if available, which tells you what is being measured
+    -  (create micro valueset(s) with extensible binding)
+1.  a patient
+1.  performing organization
+1.  a coded or numeric result value or a reason if there are no values
+  -  (create micro valueset(s) with extensible binding for coded results)
+  -  if the result value is a numeric quantity, a standard UCUM unit
+
+
+   
+Each micro atomic observation [must support]:
+
+(stuff from LRI OBX and OBR)
+
+1.  an identifier (Placer)
+1.  a time indicating when the specimen was collected
+1.  a time indicating when the measurement was reported
+1.  the specimen
+1.  a specimen rejection reason
+1.  a reference range
+1.  and interpretation (create micro valueset(s) with extensible binding for coded results)
+1.  a reason if there are no panel members
+
+
+
 
 [USLab]: http://hl7.org/fhir/uslab/uslab.html
 [Observation]: http://hl7-fhir.github.io/observation.html
@@ -105,4 +143,3 @@ stuff from LRI and USLab
 [FHIR micro example diagram]: http://healthedatainc.com/go-ftp/culture%20with%20susc%20fhir%20diagram.png
 [FHIR example]:  http://hl7-fhir.github.io/diagnosticreport-micro1.html
 [must support]:http://hl7.org/FHIR/us/daf/2016Sep/daf-core.html#definitions-interpretations-and-requirements-common-to-all-daf-actors
-
