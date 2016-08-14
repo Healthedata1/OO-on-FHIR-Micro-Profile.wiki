@@ -33,6 +33,8 @@ Micro Observation Panel|[US-Core Observation],[USLAB Observation Panel]|Observat
 Micro Coded Observations|[US-Core Observation],[USLAB Coded Observation]|Observation
 Micro Numeric Observations|[US-Core Observation],[USLAB Numeric Observation]|Observation
 Micro ABX Susceptibility Observation Panel|[US-Core Observation],[USLAB Observation Panel]|Observation
+Micro ABX Susceptibility Coded Observations|[US-Core Observation],[USLAB Coded Observation]|Observation
+Micro ABX Susceptibility Numeric Observations|[US-Core Observation],[USLAB Numeric Observation]|Observation
 
 
 **Micro Report**
@@ -97,7 +99,7 @@ Each micro atomic observation [must support]:
 
 **'Simple' Observations**
 
-Each Micro Coded Observations and Micro Numeric Observations must include:
+Each Micro (ABX Susceptibility) Coded Observations and Micro (ABX Susceptibility) Numeric Observations must include:
 
 1.  a status
 1.  an identifier (Filler)
