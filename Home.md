@@ -15,9 +15,21 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 ###Overview:
 
-[DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results (we may want to define a bundle profile or require _includes here).  [Observation] is used to both nest the susceptibility results for micro and report the atomic results.
+[DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results  [Observation] is used to both nest the susceptibility results for micro and report the atomic results.
 
-*NOTE: Due to absence of conduction in FHIR, there is no way to identify the organism targeted by the susceptibility observation.  That means when inspecting a single micro susceptibility observation resource you can not infer what organism is being tested.*
+DiagnosticReport
+  referenced Observation LOINC xxxx - panel for ach organism
+    related Observation LOINC X - identifies organism - value = xx
+    related Observation LOINC xxx - panel for susceptibility
+      related Observation LOINC yyyy
+
+Other conformance items to consider:
+
+1. Terminology
+ - create micro valueset(s) with extensible binding for coded elements
+1. Server and Client requirements:
+ - require _includes here
+ 
 
 Diagnostic Report --> Observation **panel** for each organism isolated with members
 - --> Coded Observation of the organism isolated
@@ -47,7 +59,6 @@ Each Micro Report must include
 1.  a category code of ‘LAB’
    -  (micro category code as translation?)
 1.  a code (preferably a LOINC code) which tells you what is being measured
-   -    (create a micro valueset with extensible binding)
 1.  a patient
 1.  a time indicating when the specimen was collected
 1.  a time indicating when the measurement was reported
@@ -77,10 +88,9 @@ Each Micro Observation Panel and Micro ABX Susceptibility Observation Panel must
 1.  a category code of ‘laboratory’
    -   ?micro category code as translation?
 1.  a category code of ‘result' or 'AOE'
-1.  a LOINC code, if available, which tells you what is being measured
-    -  (create micro valueset(s) with extensible binding for each type of observation panel)
-1.  a patient
+1.  a LOINC code, if available, which tells you what is being measured   
 1.  performing organization
+1.  a patient
 1.  related observations or a reason if there are no panel members
    -  reference to appropriate profiles for each type of observation panel
 
@@ -108,13 +118,10 @@ Each Micro (ABX Susceptibility) Coded Observations and Micro (ABX Susceptibility
    -   ?micro category code as translation?
 1.  a category code of ‘result' or 'AOE'
 1.  a LOINC code, if available, which tells you what is being measured
-    -  (create micro valueset(s) with extensible binding)
 1.  a patient
 1.  performing organization
 1.  a coded or numeric result value or a reason if there are no values
-  -  (create micro valueset(s) with extensible binding for coded results)
-  -  if the result value is a numeric quantity, a standard UCUM unit
-
+ 
 
    
 Each micro atomic observation [must support]:
@@ -128,7 +135,6 @@ Each micro atomic observation [must support]:
 1.  a specimen rejection reason
 1.  a reference range 
 1.  a coded interpretation of the result
- - (create micro valueset(s) with extensible binding for coded results)
 
 
 
