@@ -1,5 +1,8 @@
 Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
+This focus of this document is to outline the approach for Lab reporting of culture and sensitivity results.  It is specific to US Realm lab reporting.  however the patterns described are universal and can be applied to the core ( international ) specification.
+
+
 ##Assumptions
 
 1. Profile on [USLab] which is a profile on [US-core Observation] and [US-Core DiagnosticReport]
@@ -25,13 +28,13 @@ The DiagnosticReport references Observation panel(s) for each organism isolated.
 Other conformance items to consider:
 
 1. Terminology
- - create micro valueset(s) with extensible binding for coded elements
+ - create C&S valueset(s) with extensible binding for coded elements
 1. Server and Client requirements:
  - require _includes here
  
 
 
-Profile list:
+Profile list:  The following profile on Observation and DiagnosticReport would be used for reporting micro and susceptibility reports.
 
 Profile|Derived from|Core Resource
 ---|---|---
