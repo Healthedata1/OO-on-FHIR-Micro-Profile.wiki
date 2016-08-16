@@ -1,6 +1,6 @@
 Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
-This focus of this document is to outline the approach for Lab reporting of culture and sensitivity results.  It is specific to US Realm lab reporting.  however the patterns described are universal and can be applied to the core ( international ) specification.
+This focus of this document is to outline the approach for [Lab reporting of culture and sensitivity results] using [FHIR].  It is specific to US Realm lab reporting.  however the patterns described are universal and can be applied to the core ( international ) FHIR specification.
 
 
 ##Assumptions
@@ -135,9 +135,9 @@ Each micro atomic observation [must support]:
 
 
 
-
-
-[USLab]: http://hl7.org/fhir/uslab/uslab.html
+[Lab reporting of culture and sensitivity results]: https://en.wikipedia.org/wiki/Antibiotic_sensitivity
+[FHIR]: http://hl7-fhir.org
+[USLab]: http://hl7-fhir.uslab/uslab.html
 [Observation]: http://hl7-fhir.github.io/observation.html
 [US-core Observation]: http://hl7.org/FHIR/us/daf/2016Sep/daf-core-diagnosticreport.html
 [USLAB Observation Panel]: http://hl7.org/fhir/uslab/uslab-obspanel.html
