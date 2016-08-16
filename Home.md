@@ -30,11 +30,6 @@ Other conformance items to consider:
  - require _includes here
  
 
-Diagnostic Report --> Observation **panel** for each organism isolated with members
-- --> Coded Observation of the organism isolated
-- --> +- other Observations (e.g. colony counts,  gram positive rods)
-- --> Nested Observation panel for the susceptibility results with members
-    - coded or numeric Observations for each ABS susceptibility
 
 Profile list:
 
