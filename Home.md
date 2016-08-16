@@ -136,7 +136,7 @@ Each micro atomic observation [must support]:
 
 
 [Lab reporting of culture and sensitivity results]: https://en.wikipedia.org/wiki/Antibiotic_sensitivity
-[FHIR]: http://hl7-fhir.org
+[FHIR]: http://hl7-fhir.github.io
 [USLab]: http://hl7-fhir.uslab/uslab.html
 [Observation]: http://hl7-fhir.github.io/observation.html
 [US-core Observation]: http://hl7.org/FHIR/us/daf/2016Sep/daf-core-diagnosticreport.html
