@@ -17,11 +17,10 @@ Welcome to the OO-on-FHIR-Micro-Profile wiki!
 
 [DiagnosticReport]  is the 'entry point' for reporting and receiving micro and susceptibility results  [Observation] is used to both nest the susceptibility results for micro and report the atomic results.
 
-DiagnosticReport
-  referenced Observation LOINC xxxx - panel for ach organism
-    related Observation LOINC X - identifies organism - value = xx
-    related Observation LOINC xxx - panel for susceptibility
-      related Observation LOINC yyyy
+The DiagnosticReport references Observation panel(s) for each organism isolated.  Each Observation panel references related Observations which
+  - identify the organism
+  - (optionally) record other measurements such as a gram stain
+  - records the antibacterial susceptibility measurements with another (nested) Observation panel which references related Observations that records the susceptibility measurements.
 
 Other conformance items to consider:
 
