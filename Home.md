@@ -32,7 +32,7 @@ Other conformance items to consider:
 1. Server and Client requirements:
  - require _includes here
  
-
+### [FHIR Example Using the example in LRI R2 IG](http://healthedatainc.com/go-ftp/publish/diagnosticreport-lri-example.html)
 
 Profile list:  The following profile on Observation and DiagnosticReport would be used for reporting micro and susceptibility reports.
 
