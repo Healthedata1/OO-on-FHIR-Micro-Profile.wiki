@@ -25,6 +25,10 @@ The DiagnosticReport references Observation panel(s) for each organism isolated.
   - (optionally) record other measurements such as a gram stain
   - records the antibacterial susceptibility measurements with another (nested) Observation panel which references related Observations that records the susceptibility measurements.
 
+
+### [See FHIR Logical model with mapping to V2 and LRI]
+
+
 Other conformance items to consider:
 
 1. Terminology
@@ -32,7 +36,7 @@ Other conformance items to consider:
 1. Server and Client requirements:
  - require _includes here
  
-### [FHIR Example Using the example in LRI R2 IG](http://healthedatainc.com/go-ftp/publish/diagnosticreport-lri-example.html)
+### [FHIR Example Using the example in LRI R2 IG]
 
 Profile list:  The following profile on Observation and DiagnosticReport would be used for reporting micro and susceptibility reports.
 
@@ -150,3 +154,5 @@ Each micro atomic observation [must support]:
 [FHIR micro example diagram]: http://healthedatainc.com/go-ftp/culture%20with%20susc%20fhir%20diagram.png
 [FHIR example]:  http://hl7-fhir.github.io/diagnosticreport-micro1.html
 [must support]:http://hl7.org/FHIR/us/daf/2016Sep/daf-core.html#definitions-interpretations-and-requirements-common-to-all-daf-actors
+[FHIR Example Using the example in LRI R2 IG]: (http://healthedatainc.com/go-ftp/publish/diagnosticreport-lri-example.html)
+[See FHIR Logical model with mapping to V2 and LRI]: (http://healthedatainc.com/go-ftp/publish/microsusc.html)
