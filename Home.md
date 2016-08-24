@@ -26,7 +26,7 @@ The DiagnosticReport references Observation panel(s) for each organism isolated.
   - records the antibacterial susceptibility measurements with another (nested) Observation panel which references related Observations that records the susceptibility measurements.
 
 
-### [See FHIR Logical model with mapping to V2 and LRI]
+### See FHIR Logical model with mapping to V2 and LRI: [logical model]
 
 
 Other conformance items to consider:
@@ -36,7 +36,7 @@ Other conformance items to consider:
 1. Server and Client requirements:
  - require _includes here
  
-### [FHIR Example Using the example in LRI R2 IG]
+### FHIR Examples:  [LRI Example in FHIR]
 
 Profile list:  The following profile on Observation and DiagnosticReport would be used for reporting micro and susceptibility reports.
 
@@ -153,6 +153,6 @@ Each micro atomic observation [must support]:
 [LRI]: http://www.hl7.org/implement/standards/product_brief.cfm?product_id=279
 [FHIR micro example diagram]: http://healthedatainc.com/go-ftp/culture%20with%20susc%20fhir%20diagram.png
 [FHIR example]:  http://hl7-fhir.github.io/diagnosticreport-micro1.html
-[must support]:http://hl7.org/FHIR/us/daf/2016Sep/daf-core.html#definitions-interpretations-and-requirements-common-to-all-daf-actors
-[FHIR Example Using the example in LRI R2 IG]: (http://healthedatainc.com/go-ftp/publish/diagnosticreport-lri-example.html)
-[See FHIR Logical model with mapping to V2 and LRI]: (http://healthedatainc.com/go-ftp/publish/microsusc.html)
+[must support]: http://hl7.org/FHIR/us/daf/2016Sep/daf-core.html#definitions-interpretations-and-requirements-common-to-all-daf-actors
+[LRI Example in FHIR]: (http://healthedatainc.com/go-ftp/publish/diagnosticreport-lri-example.html)
+[FHIR Logical model]: (http://healthedatainc.com/go-ftp/publish/microsusc.html)
