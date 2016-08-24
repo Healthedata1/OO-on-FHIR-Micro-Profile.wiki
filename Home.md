@@ -156,5 +156,5 @@ Each micro atomic observation [must support]:
 [FHIR micro example diagram]: http://healthedatainc.com/go-ftp/culture%20with%20susc%20fhir%20diagram.png
 [FHIR example]:  http://hl7-fhir.github.io/diagnosticreport-micro1.html
 [must support]: http://hl7.org/FHIR/us/daf/2016Sep/daf-core.html#definitions-interpretations-and-requirements-common-to-all-daf-actors
-[LRI Example in FHIR]: (http://healthedatainc.com/go-ftp/publish/diagnosticreport-lri-example.html)
-[FHIR Logical model]: (http://healthedatainc.com/go-ftp/publish/microsusc.html)
+[LRI Example in FHIR]: http://healthedatainc.com/go-ftp/publish/diagnosticreport-lri-example.html
+[FHIR Logical model]: http://healthedatainc.com/go-ftp/publish/microsusc.html
