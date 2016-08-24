@@ -26,7 +26,8 @@ The DiagnosticReport references Observation panel(s) for each organism isolated.
   - records the antibacterial susceptibility measurements with another (nested) Observation panel which references related Observations that records the susceptibility measurements.
 
 
-### See FHIR Logical model with mapping to V2 and LRI: [FHIR Logical model]
+### See FHIR Logical model with mapping to V2 and LRI:
+ -  [FHIR Logical model]
 
 
 Other conformance items to consider:
@@ -36,7 +37,8 @@ Other conformance items to consider:
 1. Server and Client requirements:
  - require _includes here
  
-### FHIR Examples:  [LRI Example in FHIR]
+### FHIR Examples:
+-  [LRI Example in FHIR]
 
 Profile list:  The following profile on Observation and DiagnosticReport would be used for reporting micro and susceptibility reports.
 
