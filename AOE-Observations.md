@@ -1,6 +1,6 @@
 #### This Profile on Observation defines the "Ask at Order (AOE)" observations for a culture.
 
-AOEs can result in a variety of observations including coded, numeric and date responses. The Terminology refers to an initial valueset drafted by the [LOI}(#.html) workgroup. The pattern is assumed to be  one to many simple observations for each AOE.  The category 'AOE' is required for these observations in addtition to the micro and lab categories. 
+AOEs can result in a variety of observations including coded, numeric and date responses. The Terminology refers to an initial valueset drafted by the [EDOS}(http://www.hl7.org/documentcenter/public/standards/dstu/V2_IG_LTCF_R2_DSTU_R2_2015SEP.pdf) workgroup. The pattern is assumed to be  one to many simple observations for each AOE.  The category 'AOE' is required for these observations in addtition to the micro and lab categories. 
 
 **Based on [DAF-Core/US-Core](http://hl7.org/FHIR/us/daf/2016Sep/daf-core-resultobs.html)  plus additional  [USlab (LRI)](http://hl7.org/fhir/uslab/uslab-obscode.html) and *US-Core Micro Report constraints* (in italics):**
 
@@ -27,7 +27,7 @@ Each AOE Observation must include:
 
 **Terminology considerations** ( note need help from community to work these out)
 
-For `Observation.code`  - [extensible binding](http://hl7-fhir.github.io/terminologies.html#extensible) 
+For `Observation.code`  - [extensible binding](http://hl7-fhir.github.io/terminologies.html#extensible) to [list of AOEs from  EDOS](http://www.hl7.org/documentcenter/public/standards/dstu/V2_IG_LTCF_R2_DSTU_R2_2015SEP.pdf)
 
 - View [US-Core Gram Stain Codes Value Set](https://github.com/Healthedata1/OO-on-FHIR-Micro-Profile/blob/master/resources/valuesets/valueset-gramstain-codes.xml)
 
