@@ -1,6 +1,6 @@
 #### This Profile on Observation defines any other observations not otherwise listed for a culture.
 
-labs can report a variety of other observations for a micro report. Many of these fall into the geneeric other category.
+labs can report a variety of other observations for a micro report. Many of these fall into the generic other category.
 
 **Based on [DAF-Core/US-Core](http://hl7.org/FHIR/us/daf/2016Sep/daf-core-resultobs.html)  plus additional  [USlab (LRI)](http://hl7.org/fhir/uslab/uslab-obscode.html) and *US-Core Micro Report constraints* (in italics):**
 
