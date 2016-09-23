@@ -10,7 +10,7 @@ Each AOE Observation must include:
 1.  a status
 1.  a category code of ‘laboratory’
    -   *micro category code as translation*
-1. a category code of 'AOE' (  this is currently implemented as a translation - THIS IS WRONG BUT Currently US_core observation is limited to 1..1 - need to update the US-Core before can repeat - made a ballot comment to change this)
+1. *a category code of 'AOE'* (  this is currently implemented as a translation - THIS IS WRONG BUT Currently US_core observation is limited to 1..1 - need to update the US-Core before can repeat - made a ballot comment to change this)
 1.  a LOINC code, if available, which tells you what is being measured   
 1.  *performing organization*
 1.  a patient
