@@ -15,7 +15,7 @@ Each Other Observation must include:
 1.  a patient
 1.  a result value and, if the result value is a numeric quantity, a standard UCUM unit
 
-**Each AOE must include: [must support](http://hl7.org/FHIR/us/daf/2016Sep/daf-core.html):**
+**Each Observation must include: [must support](http://hl7.org/FHIR/us/daf/2016Sep/daf-core.html):**
 
 (stuff from LRI OBX and OBR)
 
