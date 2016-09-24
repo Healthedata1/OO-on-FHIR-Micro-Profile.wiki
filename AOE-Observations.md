@@ -29,8 +29,8 @@ Each AOE Observation must include:
 
 For `Observation.code`  - [extensible binding](http://hl7-fhir.github.io/terminologies.html#extensible) to [list of AOEs from  EDOS](http://www.hl7.org/documentcenter/public/standards/dstu/V2_IG_LTCF_R2_DSTU_R2_2015SEP.pdf)
 
-- View [US-Core Gram Stain Codes Value Set](https://github.com/Healthedata1/OO-on-FHIR-Micro-Profile/blob/master/resources/valuesets/valueset-gramstain-codes.xml)
+- View [US-Core AOES Value Set](https://github.com/Healthedata1/OO-on-FHIR-Micro-Profile/blob/master/resources/valuesets/valueset-aoes.xml)
 
 *NOTE: Specific AOEs may have specific answer lists as well.*
 
-#### View [US-Core AOE StructureDefinition](../blob/master/resources/sds/gramstain-component.xml)
+#### View [US-Core AOE StructureDefinition](../blob/master/resources/sds/aoe-observation.xml)
