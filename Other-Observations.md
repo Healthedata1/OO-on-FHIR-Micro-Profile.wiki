@@ -28,4 +28,4 @@ Each Other Observation must include:
 
 none
 
-#### View [US-Core Micro Other StructureDefinition](../blob/master/resources/sds/other.xml)
+#### View [US-Core Micro Other StructureDefinition](../blob/master/resources/sds/other-observation.xml)
