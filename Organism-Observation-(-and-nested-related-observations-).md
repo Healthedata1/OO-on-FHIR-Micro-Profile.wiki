@@ -5,7 +5,7 @@ The point of a culture is isolate and identify the bug(s) in a specimen.  This p
 **Based on [DAF-Core/US-Core](http://hl7.org/FHIR/us/daf/2016Sep/daf-core-resultobs.html)  plus additional  [USlab (LRI)](http://hl7.org/fhir/uslab/uslab-obscode.html) and *US-Core Micro Report constraints* (in italics):**
 
 
-Each Other Observation must include:
+Each Observation must include:
 
 1.  a status
 1.  a category code of ‘laboratory’
