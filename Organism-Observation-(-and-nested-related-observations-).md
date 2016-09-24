@@ -22,14 +22,13 @@ Each Other Observation must include:
 1.  an identifier (Filler/Placer) - *Discuss whether this is a must support - not an LRI requirement*
 1.  a time indicating when the specimen was collected 
 1.  a time indicating when the measurement was reported
-1.  a specimen
-1.  
-
+1.  the specimen
+1.  a specimen rejection reason  *This is really a data absent reason and should go there instead of an extension on Obs - consider a DAR profile*
 
 **Terminology considerations** ( note need help from community to work these out)
 
-This uses the same set of codes that are found in the [microreport profile]()
+This uses the same set of codes that are found in the [microreport profile](2.-Micro-Report)
 
-hjkl
 
-#### View [US-Core AOE StructureDefinition](../blob/master/resources/sds/gramstain-component.xml)
+
+#### View [US-Core Organism StructureDefinition](../blob/master/resources/sds/gramstain-component.xml)
